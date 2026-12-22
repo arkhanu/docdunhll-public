@@ -1,0 +1,19 @@
+{
+  "repository": "arkhanu/docdunhll-public",
+  "purpose": "Bank asset sampel, arahan, dan template agar AI agent dapat generate konten harian dari satu teks arahan pendek.",
+  "agent_entrypoints": [
+    "AGENTS.md",
+    "INDEX.json"
+  ],
+  "templates": [
+    {
+      "id": "wawancara-wening-v4-dnhll-ceo",
+      "name": "Template Wawancara Wening V4 DNHLL Tema CEO",
+      "version": "v4",
+      "updated": "2026-12-22",
+      "path": "templates/wawancara-wening-v4-dnhll-ceo",
+      "manifest": "templates/wawancara-wening-v4-dnhll-ceo/template.json",
+      "entrypoint": "templates/wawancara-wening-v4-dnhll-ceo/00-ARAHAN.md"
+    }
+  ]
+}

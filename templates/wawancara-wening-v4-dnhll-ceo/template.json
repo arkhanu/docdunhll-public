@@ -1,0 +1,179 @@
+{
+  "id": "wawancara-wening-v4-dnhll-ceo",
+  "name": "Template Wawancara Wening V4 DNHLL Tema CEO",
+  "version": "v4",
+  "updated": "2026-12-22",
+  "source_package": "template-wawancara-wening-v4-dnhll-ceo.zip",
+  "entrypoints": [
+    "00-ARAHAN.md",
+    "PRODUCT.md",
+    "prompt/prompt-dua-arah-template.txt",
+    "prompt/contoh-prompt-ceo.txt",
+    "skill/CATATAN-SKILL.md"
+  ],
+  "assets": [
+    {
+      "path": "bahan/backsound-dj-voices-in-my-head.mp3",
+      "bytes": 487743,
+      "sha256": "e40ceea2949e6ffb0a0233f262fbe52fcbed16cd1a9e6d025b1dd9c264de6966",
+      "binary": true
+    },
+    {
+      "path": "produk/sampel-dnhll.jpg",
+      "bytes": 790282,
+      "sha256": "183442fb89b56250bc916600a2d1a306633b70d84f31494ae4441238160d965c",
+      "binary": true
+    }
+  ],
+  "files": [
+    {
+      "path": "00-ARAHAN.md",
+      "bytes": 4661,
+      "sha256": "79534a6ab301be24d5b3f9c7de9d425338e09abef6c59e3169a366f81904820d",
+      "binary": false
+    },
+    {
+      "path": "PRODUCT.md",
+      "bytes": 927,
+      "sha256": "acc7fc9f2492334151ef20cffca547e8de887a6c8eaaceca4198f096b5cc4fd7",
+      "binary": false
+    },
+    {
+      "path": "bahan/backsound-dj-voices-in-my-head.mp3",
+      "bytes": 487743,
+      "sha256": "e40ceea2949e6ffb0a0233f262fbe52fcbed16cd1a9e6d025b1dd9c264de6966",
+      "binary": true
+    },
+    {
+      "path": "produk/sampel-dnhll.jpg",
+      "bytes": 790282,
+      "sha256": "183442fb89b56250bc916600a2d1a306633b70d84f31494ae4441238160d965c",
+      "binary": true
+    },
+    {
+      "path": "prompt/contoh-prompt-ceo.txt",
+      "bytes": 5332,
+      "sha256": "5caf3d7c431482c2a94ede86eb20ac539a345c45df4501bc47a4a964e15a7939",
+      "binary": false
+    },
+    {
+      "path": "prompt/prompt-dua-arah-template.txt",
+      "bytes": 2199,
+      "sha256": "a8bcc882d4450d5c3ee02dab23fae1a6b110ba94203b978359a9ae7627a614a5",
+      "binary": false
+    },
+    {
+      "path": "sampeljadi/README.md",
+      "bytes": 251,
+      "sha256": "5eb02bbc57695a8fd4ae743988e6c0f6cfa88ceb9259fa5b762a7db28d9f5f2a",
+      "binary": false
+    },
+    {
+      "path": "skill/CATATAN-SKILL.md",
+      "bytes": 1155,
+      "sha256": "5e8b5fde7fa38efd99b539f5237c9b6de157cae9461835b1fbeebc3e7c5a48fa",
+      "binary": false
+    },
+    {
+      "path": "skill/locked_character_video_qc/SKILL.md",
+      "bytes": 4690,
+      "sha256": "09453685c9ff3bc21c155e413738796705d7f37677a9145f6c05de71ec9052ce",
+      "binary": false
+    },
+    {
+      "path": "skill/locked_character_video_qc/skill.yaml",
+      "bytes": 2764,
+      "sha256": "fcf81ae29f262e139a4efca68c8afd59aa479ce6c4d43074c93e6fbb3e9c2c23",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/CONSTITUTION.md",
+      "bytes": 1469,
+      "sha256": "0a5cca1ff56e4734038d7dfec3a70d941603064bbcc269c6d3548af4b4428d70",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/LICENSE",
+      "bytes": 1068,
+      "sha256": "e60277012eac19a7b6d872f628fe11aedc34fa432392cc161337840cfe50aaca",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/README.md",
+      "bytes": 7785,
+      "sha256": "476a70f49029686b0bbe8fbb41f71fe8131c9501b23d42eb3baa9d52085f8e86",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/SKILL.md",
+      "bytes": 3424,
+      "sha256": "8d9b3acaa302ecba0b1c402344324f9689933af3e1382f4cdd61debf070f9714",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/bin/extract_frames.py",
+      "bytes": 1147,
+      "sha256": "8171c5c235c6bf1e75d012aceb31ddffb2c98203e198ee5d8e6c4ab9ac28d6a2",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/references/cases/INDEX.md",
+      "bytes": 1461,
+      "sha256": "a4306ec9226c3a001d4eb69432a79f59349ae1d03c5e6c8aef7964357b40ce9b",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/references/cases/cases-2026-10-05.md",
+      "bytes": 6650,
+      "sha256": "e1e5c68c297cec2f9f10c79e009d281252bf0d6c356ec18f1befe0a31ba9828d",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/references/consistency.md",
+      "bytes": 1708,
+      "sha256": "4a019912337fc1e3a9cfb1dea4864b820eb93cf5ebe4bc0dc1ffe02ae3b30a9c",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/references/dialogue.md",
+      "bytes": 888,
+      "sha256": "c7086bf153d12819e34eb640a7fc537c33b580056e66919f8f8aabca416db151",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/references/integration.md",
+      "bytes": 1370,
+      "sha256": "c81f5cf5b568796e6800b21e9f5abcc65505b54bc7b0ad4a8fe9e0fc03422b06",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/references/model-notes.md",
+      "bytes": 1365,
+      "sha256": "33e025024c40a8b9ac99e5f3a8dca5311cfba86e9fbd0ae0f82215fffffa9067",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/references/prompt-template.md",
+      "bytes": 2019,
+      "sha256": "4bccee83194709cc4a16a4284694b3c13581ff4629c1b5e812852ef6ab71058b",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/references/stitch-workflow.md",
+      "bytes": 1399,
+      "sha256": "224d9669cb4bb0468e2c03df61056d43dda517dc3fe2356ed21043096097edf1",
+      "binary": false
+    },
+    {
+      "path": "skill/muse_video_prompt_skill/skill.yaml",
+      "bytes": 322,
+      "sha256": "ba828d2c8fe474a8b63bd0aa32e41d3fdf6fced624d3a71357c7e213d7c0db39",
+      "binary": false
+    }
+  ],
+  "locked_product_asset": "produk/sampel-dnhll.jpg",
+  "sample_video": {
+    "folder": "sampeljadi/",
+    "status": "folder sampeljadi/ disiapkan untuk video sampel jadi; jika ada video di dalamnya, tonton sebagai acuan ritme/framing/caption/pop-up/penutup, tetapi aturan nama dan tema di 00-ARAHAN.md tetap menang atas ejaan/tema video sampel lama."
+  }
+}

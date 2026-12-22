@@ -1,0 +1,24 @@
+name: locked_character_video_qc
+title: Locked Character Video QC
+description: Produce locked-character video episodes that pass a pre-release QC gate on first frames, product exactness and voice before upload, used in addition to prompt and film pipelines.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - runtime-child:2024966e-ee1f-51c8-9361-ec2cc5b6eb19
+  - runtime-child:59d523d2-ad90-5441-83ec-1a6d419d0881
+  - runtime-child:5d6d1d78-a8f0-5522-99b6-a817e267f2de
+  - runtime-child:f1d4bdc8-437e-570e-bbd2-4f51b391ac1c
+  - konten-harian-0700
+  - user-msg:7ad632e7
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 21 days after install, across the next locked-character episodes and daily shorts, no uploaded video is rejected by the user for character, product or voice drift, and at least 9 of 10 uploads pass QC on the first uploaded take.
+    window_days: 21
+  needs_review: false
+  rationale: 'The audit window shows repeated QC rejections across independent locked-character productions for product cover text and spelling, back cover garbling, voice pitch and speaker order, swallowed lines and age drift, plus one daily-short pilot that passed per-second sampling and was then rejected by the user for a head covering change in the first second. The existing generic video prompt skill at ../muse_video_prompt_skill/SKILL.md (sibling skill in this package) covers prompt writing, generation, stitching and general frame verification, states it does not do lock-face commitment, and leaves audio, lip-sync and dynamic continuity to user final verification. The animated short film skill at the animated_short_film skill (not included in this package) covers an end-to-end animated film pipeline from character sheets through story bible, keyframes, voiceover and assembly with its own aspect ratio lock and on-model rules. This proposal is complementary, not a replacement: it applies only after generation as an additional pre-release gate for locked-character episodic video where the user supplied locked references, encodes sub-second first-two-seconds comparison, pitch per speaker window as measured evidence for user final verification, product exactness at medium and close distance, the fresh versus resume choice for frontal product text, and editing-only text and music, and explicitly defers prompt writing, lock-face promises, audio and lip-sync final judgment, and the animated film pipeline to the existing skills. It carries no series-specific character, product or channel facts.'
+  review_after: 2026-12-28T11:06:06.877929+00:00
+  reviewed_at: 2026-12-07T11:06:06.877929+00:00
+  run_id: sirun_f16e5d75822d4e6082896e1a3e06c865

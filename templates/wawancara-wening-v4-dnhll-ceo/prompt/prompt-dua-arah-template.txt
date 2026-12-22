@@ -1,0 +1,33 @@
+TEMPLATE PROMPT — WAWANCARA DUA ARAH WENING DNHLL TEMA CEO (ganti semua [kurung])
+==================================================================================
+Catatan: nama varian di dialog prompt ini adalah UCAPAN (diucapkan "Dunhil"),
+bukan teks tampil. Teks tertulis di caption/pop-up/penutup selalu "DNHLL".
+
+Video wawancara DUA ARAH di [LOKASI TEMA CEO + SUASANA LATAR]. Perempuan Indonesia
+dewasa [UMUR 25-35], badan cukup berisi dan montok proporsional, berpakaian cantik
+ala CEO office lady Jepang: [WARNA] blazer elegan pas badan, blus rapi, rok pendek
+mini pencil skirt di atas lutut, sepatu hak tinggi, tas tangan elegan, rambut
+[DESKRIPSI RAMBUT] tertata rapi, makeup elegan, aura percaya diri berwibawa;
+[DESKRIPSI WAJAH — harus beda dari segmen lain], berdiri menghadap kamera,
+framing medium shot dari paha ke atas supaya outfit CEO-nya terlihat. Dari luar
+frame, seorang WARTAWAN COWOK (hanya suaranya, orangnya tidak terlihat) memegang
+mic wawancara berflag kubus HITAM glossy yang tercetak desain poster 'XRD' huruf
+kapital putih sangat besar memenuhi muka kubus dengan aksen merah-emas — desain
+itu bagian fisik mic sejak awal, menempel alami mengikuti gerakan mic, bukan
+tempelan. Wartawan cowok bertanya dengan suara pria yang jelas: '[PERTANYAAN]'
+Selama wartawan bertanya, perempuan itu diam mendengarkan dengan mulut tertutup
+rapat yang sama sekali tidak bergerak, hanya tersenyum tipis dan mengangguk kecil;
+mic kemudian disodorkan ke dekat mulutnya, dan mulutnya hanya mulai bergerak
+berbicara setelah itu, saat gilirannya menjawab dengan suara perempuan:
+'[JAWABAN — selalu menyebut ucapan: Wening Dunhil Blue X Scandalous]'. Dua suara
+berbeda bergantian; perempuan tidak bersuara dan mulutnya tidak bergerak di luar
+giliran jawabannya. Vertikal 9:16, fotorealistik, kamera handheld goyang tipis ala
+konten TikTok, tanpa caption atau teks apa pun di dalam frame, tidak memegang
+botol parfum. Durasi adegan sekitar 8 detik.
+
+Contoh jawaban (ucapan):
+- 'Wening Dunhil Blue X Scandalous.'
+- 'Wening Dunhil Blue X Scandalous dong.'
+- 'Pilihanku Wening Dunhil Blue X Scandalous.'
+
+Caption saat editing menulis jawaban itu sebagai: Wening DNHLL Blue x Scandalous.
