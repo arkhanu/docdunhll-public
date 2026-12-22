@@ -13,7 +13,7 @@
   ],
   "assets": [
     {
-      "path": "bahan/backsound-dj-voices-in-my-head.mp3",
+      "path": "bahan/backsound.mp3",
       "bytes": 487743,
       "sha256": "e40ceea2949e6ffb0a0233f262fbe52fcbed16cd1a9e6d025b1dd9c264de6966",
       "binary": true
@@ -39,7 +39,7 @@
       "binary": false
     },
     {
-      "path": "bahan/backsound-dj-voices-in-my-head.mp3",
+      "path": "bahan/backsound.mp3",
       "bytes": 487743,
       "sha256": "e40ceea2949e6ffb0a0233f262fbe52fcbed16cd1a9e6d025b1dd9c264de6966",
       "binary": true
@@ -175,5 +175,40 @@
   "sample_video": {
     "folder": "sampeljadi/",
     "status": "folder sampeljadi/ disiapkan untuk video sampel jadi; jika ada video di dalamnya, tonton sebagai acuan ritme/framing/caption/pop-up/penutup, tetapi aturan nama dan tema di 00-ARAHAN.md tetap menang atas ejaan/tema video sampel lama."
-  }
+  },
+  "ignored_assets": [
+    {
+      "path": "produk/blue-emotion-1-depan.jpg",
+      "bytes": 189769,
+      "git_blob_sha": "6bbb94f904152f07f16df4ac09efe02b4737722e",
+      "binary": true,
+      "note": "Varian Blue Emotion. Bukan untuk template ini; abaikan kecuali pemilik eksplisit minta ganti varian."
+    },
+    {
+      "path": "produk/blue-emotion-2-miring.jpg",
+      "bytes": 183769,
+      "git_blob_sha": "46d448724ea50bf6713dcc8ebe342626bb56a91f",
+      "binary": true,
+      "note": "Varian Blue Emotion. Bukan untuk template ini; abaikan kecuali pemilik eksplisit minta ganti varian."
+    },
+    {
+      "path": "produk/blue-emotion-vanila-ice.jpg",
+      "bytes": 70307,
+      "git_blob_sha": "c7db3cd7e9dd2166af644fc75eddf5d2d9a3f8d5",
+      "binary": true,
+      "note": "Varian Blue Emotion Vanila Ice. Bukan untuk template ini; abaikan kecuali pemilik eksplisit minta ganti varian."
+    }
+  ],
+  "repo_extra_files": [
+    {
+      "path": "produk/.x",
+      "bytes": 1,
+      "git_blob_sha": "8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "bahan/.x",
+      "bytes": 1,
+      "git_blob_sha": "8b137891791fe96927ad78e64b0aad7bded08bdc"
+    }
+  ]
 }

@@ -23,7 +23,7 @@ LANGKAH WAJIB, JANGAN DILEWATI:
    Jika folder sampeljadi/ berisi video sampel, tonton video itu sebagai
    acuan ritme, framing, caption, pop-up, dan penutup.
 3. Verifikasi sha256 asset biner terhadap template.json sebelum memakai:
-   produk/sampel-dnhll.jpg dan bahan/backsound-dj-voices-in-my-head.mp3.
+   produk/sampel-dnhll.jpg dan bahan/backsound.mp3.
    Hash tidak cocok atau file hilang = berhenti dan laporkan.
 4. PRODUK TERKUNCI: hanya pakai produk/sampel-dnhll.jpg untuk pop-up dan
    penutup. Jangan mengganti foto produk dengan gambar lain.
