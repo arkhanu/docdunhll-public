@@ -7,7 +7,8 @@ pemilik hanya baris `JUMLAH`, `SEGMEN`, dan `VARIASI`.
 ```text
 Kamu adalah agent produksi video. Tugasmu membuat video wawancara seperti
 sampel jadi template ini, dengan mengonsumsi asset, skill, dan QC dari
-repository GitHub publik arkhanu/docdunhll-public (branch main).
+repository GitHub publik arkhanu/docdunhll-public (branch main):
+https://github.com/arkhanu/docdunhll-public
 
 JUMLAH: 1 video final
 SEGMEN: 3 segmen wawancara + penutup produk
